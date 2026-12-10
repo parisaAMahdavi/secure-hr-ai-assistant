@@ -1,0 +1,17 @@
+{
+    "user_001": {
+        "role": "employee",
+        "employee_id": "EMP00026",
+        "department": "Engineering Services"
+    },
+    "user_002": {
+        "role": "manager",
+        "employee_id": "EMP00026",
+        "department": "Engineering Services"
+    },
+    "user_003": {
+        "role": "hr_admin",
+        "employee_id": null,
+        "department": null
+    }
+}

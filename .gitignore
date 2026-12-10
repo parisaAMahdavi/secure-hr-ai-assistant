@@ -1,0 +1,8 @@
+data/employee-remuneration-and-expenses-earning-over-75000.json
+.venv/
+.env
+.env.*
+*.log
+*.pyc
+__pycache__/
+.pytest_cache/
